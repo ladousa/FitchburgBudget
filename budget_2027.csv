@@ -1,0 +1,691 @@
+category,department,expense_category,exp_type_category,expense_name,amount,fund_key
+General Government,Mayor & Council,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - MAYOR & CC,50500,general
+General Government,Mayor & Council,Salary & Benefits,Salary & Benefits,FICA,3863,general
+General Government,Mayor & Council,Salary & Benefits,Salary & Benefits,PER DIEMS - YOUTH COMM,1680,general
+General Government,Mayor & Council,General Office,General Office,OFFICE SUPPLIES & POSTAGE,500,general
+General Government,Mayor & Council,General Office,General Office,PUBLICATIONS & DUES,21300,general
+General Government,Mayor & Council,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,5450,general
+General Government,Mayor & Council,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,125,general
+General Government,Mayor & Council,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,1650,general
+General Government,Mayor & Council,General Office,General Office,PUBLIC INFORMATION & EDUCATION,1500,general
+General Government,Mayor & Council,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,9925,general
+General Government,Mayor & Council,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,905,general
+General Government,Mayor & Council,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,540,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,SALARIES & WAGES-ADMIN,446710,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,FICA,34273,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,WRS,32481,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,LONGEVITY,1215,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,HEALTH INS,83562,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,LIFE INS,1251,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,DISABILITY INS,1200,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,DENTAL INS,4490,general
+General Government,Admin,Salary & Benefits,Salary & Benefits,Admin Holiday Premium,93,general
+General Government,Admin,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",125,general
+General Government,Admin,General Office,General Office,OFFICE SUPPLIES & POSTAGE,350,general
+General Government,Admin,General Office,General Office,PUBLICATIONS & DUES,2625,general
+General Government,Admin,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,8000,general
+General Government,Admin,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,900,general
+General Government,Admin,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",500,general
+General Government,Admin,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPP,300,general
+General Government,Admin,General Office,General Office,PUBLIC INFORMATION & EDUCATION,5000,general
+General Government,Admin,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT OPERATING EXPENSE,100,general
+General Government,Admin,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,350,general
+General Government,Admin,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,22935,general
+General Government,Admin,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,6185,general
+General Government,Admin,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,1625,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - MUN COURT,154997,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,6388,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,FICA,12418,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,WRS,6755,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,LONGEVITY BENEFIT,945,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,HEALTH INS,27854,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,LIFE INS,246,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,DISABILITY INS,400,general
+General Government,Municipal Court,Salary & Benefits,Salary & Benefits,DENTAL INS,1497,general
+General Government,Municipal Court,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",205,general
+General Government,Municipal Court,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,3000,general
+General Government,Municipal Court,General Office,General Office,OFFICE SUPPLIES & POSTAGE,3730,general
+General Government,Municipal Court,General Office,General Office,PUBLICATIONS & DUES,260,general
+General Government,Municipal Court,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,2285,general
+General Government,Municipal Court,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,300,general
+General Government,Municipal Court,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,2600,general
+General Government,Municipal Court,Election Costs,Election Costs,OTHER - DOT SUSPENSION FEES,2000,general
+General Government,Municipal Court,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,18735,general
+General Government,Municipal Court,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,2210,general
+General Government,Municipal Court,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,1625,general
+General Government,Legal,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - LEGAL DEPT,166430,general
+General Government,Legal,Salary & Benefits,Salary & Benefits,FICA,12732,general
+General Government,Legal,Salary & Benefits,Salary & Benefits,WRS,12066,general
+General Government,Legal,Salary & Benefits,Salary & Benefits,HEALTH INS,27854,general
+General Government,Legal,Salary & Benefits,Salary & Benefits,LIFE INS,160,general
+General Government,Legal,Salary & Benefits,Salary & Benefits,DISABILITY INS,400,general
+General Government,Legal,Salary & Benefits,Salary & Benefits,DENTAL INS,1497,general
+General Government,Legal,Outside Legal Counsel,Software and Contracted Services,OUTSIDE LEGAL COUNSEL,85000,general
+General Government,Legal,General Office,General Office,PUBLICATIONS & DUES,5375,general
+General Government,Legal,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,5200,general
+General Government,Legal,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,560,general
+General Government,Legal,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,600,general
+General Government,Legal,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,6315,general
+General Government,Legal,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,2665,general
+General Government,Legal,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,540,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - CLERKS OFFC,299923,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,OVERTIME WAGES,7243,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,62996,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,FICA,23693,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,WRS,22328,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,LONGEVITY BENEFIT,810,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,HEALTH INS,94904,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,LIFE INS,1349,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,DISABILITY INS,1519,general
+General Government,City Clerk,Salary & Benefits,Salary & Benefits,DENTAL INS,5032,general
+General Government,City Clerk,Software and Contracted Services,Software and Contracted Services,PROFESSIONAL SERVICES,2500,general
+General Government,City Clerk,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",28170,general
+General Government,City Clerk,Software and Contracted Services,Software and Contracted Services,PUBLIC NOTICES & ADVERTISEMENT,19500,general
+General Government,City Clerk,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL,1080,general
+General Government,City Clerk,General Office,General Office,OFFICE SUPPLIES & POSTAGE,5020,general
+General Government,City Clerk,General Office,General Office,"PUBLICATIONS, DUES",640,general
+General Government,City Clerk,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,6400,general
+General Government,City Clerk,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,1095,general
+General Government,City Clerk,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,50,general
+General Government,City Clerk,Election Costs,Election Costs,ELECTION COSTS,33345,general
+General Government,City Clerk,General Office,General Office,LEASE/RENTAL COSTS,3015,general
+General Government,City Clerk,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,57345,general
+General Government,City Clerk,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,6570,general
+General Government,City Clerk,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,2170,general
+General Government,HR,Salary & Benefits,Salary & Benefits,SALARIES & WAGES-HR,277517,general
+General Government,HR,Salary & Benefits,Salary & Benefits,FICA,21278,general
+General Government,HR,Salary & Benefits,Salary & Benefits,WRS,20165,general
+General Government,HR,Salary & Benefits,Salary & Benefits,LONGEVITY,630,general
+General Government,HR,Salary & Benefits,Salary & Benefits,PER DIEMS - CEAC,1600,general
+General Government,HR,Salary & Benefits,Salary & Benefits,HEALTH INS,83562,general
+General Government,HR,Salary & Benefits,Salary & Benefits,LIFE INS,733,general
+General Government,HR,Salary & Benefits,Salary & Benefits,DISABILITY INS,1184,general
+General Government,HR,Salary & Benefits,Salary & Benefits,DENTAL INS,4490,general
+General Government,HR,Software and Contracted Services,Software and Contracted Services,PROFESSIONAL SERVICES,1625,general
+General Government,HR,Software and Contracted Services,Software and Contracted Services,RECRUITMENT & TEST - GEN,4515,general
+General Government,HR,Software and Contracted Services,Software and Contracted Services,RECRUITMENT & TEST - PD,13800,general
+General Government,HR,Software and Contracted Services,Software and Contracted Services,RECRUITMENT & TEST - FD,13440,general
+General Government,HR,Software and Contracted Services,Software and Contracted Services,RECRUITMENT & TEST - HIGHWAY,1815,general
+General Government,HR,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,8000,general
+General Government,HR,General Office,General Office,OFFICE SUPPLIES & POSTAGE,500,general
+General Government,HR,General Office,General Office,"PUBLICATIONS, DUES",1975,general
+General Government,HR,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,4230,general
+General Government,HR,"Training, Travel, Tuition","Training, Travel, Tuition",TUITION REIMBURSEMENT,1160,general
+General Government,HR,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,245,general
+General Government,HR,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPP,1300,general
+General Government,HR,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT OPERATING EXPENSE,2000,general
+General Government,HR,General Office,General Office,EMPLOYEE RECOG & MEMORIALS,5550,general
+General Government,HR,General Office,General Office,SAFETY & HEALTH PROGRAMS,100,general
+General Government,HR,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,18940,general
+General Government,HR,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,4682,general
+General Government,HR,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,1625,general
+General Government,Sustainability,Salary & Benefits,Salary & Benefits,SALARIES & WAGES-SUSTAINABILIT,38874,general
+General Government,Sustainability,Salary & Benefits,Salary & Benefits,FICA,2974,general
+General Government,Sustainability,Salary & Benefits,Salary & Benefits,WRS,2818,general
+General Government,Sustainability,Salary & Benefits,Salary & Benefits,PER DIEMS - COMMISSIONS & BDS,1200,general
+General Government,Sustainability,Salary & Benefits,Salary & Benefits,HEALTH INS,13983,general
+General Government,Sustainability,Salary & Benefits,Salary & Benefits,LIFE INS,37,general
+General Government,Sustainability,Salary & Benefits,Salary & Benefits,DISABILITY INS,201,general
+General Government,Sustainability,Salary & Benefits,Salary & Benefits,DENTAL INS,751,general
+General Government,Sustainability,Software and Contracted Services,Software and Contracted Services,PROFESSIONAL SERVICES,3000,general
+General Government,Sustainability,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",1975,general
+General Government,Sustainability,General Office,General Office,"PUBLICATIONS, DUES",475,general
+General Government,Sustainability,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,1000,general
+General Government,Sustainability,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,280,general
+General Government,Sustainability,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPP,900,general
+General Government,Sustainability,General Office,General Office,PUBLIC INFORMATION & EDUCATION,100,general
+General Government,Sustainability,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,3120,general
+General Government,Sustainability,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,1410,general
+General Government,Sustainability,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,270,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - FINANCE,426337,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,OVERTIME WAGES,766,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,4685,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,FICA,33144,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,WRS,31071,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,LONGEVITY BENEFIT,1148,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,HEALTH INS,109607,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,LIFE INS,1112,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,DISABILITY INS,1621,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,DENTAL INS,5938,general
+General Government,Finance,Salary & Benefits,Salary & Benefits,Finance Holiday Premium,318,general
+General Government,Finance,Software and Contracted Services,Software and Contracted Services,AUDIT & FINANCIAL CONSULTING,56590,general
+General Government,Finance,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",292120,general
+General Government,Finance,Debt Collection,Other Expenses,DEBT COLLECTION EXPENSE,2000,general
+General Government,Finance,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL,1350,general
+General Government,Finance,General Office,General Office,OFFICE SUPPLIES & POSTAGE,7400,general
+General Government,Finance,General Office,General Office,"PUBLICATIONS, DUES",1675,general
+General Government,Finance,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,10300,general
+General Government,Finance,"Training, Travel, Tuition","Training, Travel, Tuition",TUITION REIMBURSEMENT,5250,general
+General Government,Finance,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,665,general
+General Government,Finance,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,2405,general
+General Government,Finance,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT OPERATING EXPENSE,50,general
+General Government,Finance,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,175,general
+General Government,Finance,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,33760,general
+General Government,Finance,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,8620,general
+General Government,Finance,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,2085,general
+General Government,Finance,Debt Collection,Other Expenses,BAD DEBT EXPENSE,3000,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,SALARIES & WAGES-ASSESSORS OFC,445101,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,OVERTIME WAGES,4332,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,FICA,34382,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,WRS,32584,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,PER DIEMS - BOR,1260,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,HEALTH INS,106246,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,LIFE INS,828,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,DISABILITY INS,2000,general
+General Government,Assessing,Salary & Benefits,Salary & Benefits,DENTAL INS,5574,general
+General Government,Assessing,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",22080,general
+General Government,Assessing,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL,32700,general
+General Government,Assessing,General Office,General Office,OFFICE SUPPLIES & POSTAGE,10200,general
+General Government,Assessing,General Office,General Office,"PUBLICATIONS, DUES",1070,general
+General Government,Assessing,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,240,general
+General Government,Assessing,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,3600,general
+General Government,Assessing,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,350,general
+General Government,Assessing,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",1500,general
+General Government,Assessing,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,300,general
+General Government,Assessing,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT OPERATING EXPENSE,50,general
+General Government,Assessing,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,350,general
+General Government,Assessing,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,33375,general
+General Government,Assessing,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,13725,general
+General Government,Assessing,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,2710,general
+Buildings & Grounds,City Buildings,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,11325,general
+Buildings & Grounds,City Buildings,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,2500,general
+Buildings & Grounds,City Buildings,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,2000,general
+Buildings & Grounds,City Buildings,Utilities,Utilities,UTILITIES,29770,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,SALARIES & WAGES,28179,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,FICA,2156,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,WRS,2043,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,LIFE INS,41,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,DISABILITY INS,175,general
+Buildings & Grounds,City Buildings,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINTENANCE BY OTHER,29250,general
+Buildings & Grounds,City Buildings,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINTENANCE SUPPLIES,5000,general
+Buildings & Grounds,City Buildings,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,2500,general
+Buildings & Grounds,City Buildings,Utilities,Utilities,UTILITIES,39805,general
+Buildings & Grounds,City Buildings,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,655,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,SALARIES & WAGES-NEW CITY HALL,222820,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,OVERTIME,7078,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,FICA,19317,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,WRS,16384,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,LONGEVITY,1890,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,HEALTH INS,53123,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,LIFE INS,1132,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,DISABILITY INS,955,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,DENTAL INS,2787,general
+Buildings & Grounds,City Buildings,Salary & Benefits,Salary & Benefits,B&G ON CALL PAY,20728,general
+Buildings & Grounds,City Buildings,Software and Contracted Services,Software and Contracted Services,REPAIR & MAINT - BY OTHERS,47600,general
+Buildings & Grounds,City Buildings,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,700,general
+Buildings & Grounds,City Buildings,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,1000,general
+Buildings & Grounds,City Buildings,Vehicle Expense,"Vehicle Expense, Gas, Fuel",VEHICLE EXPENSE,1000,general
+Buildings & Grounds,City Buildings,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR AND MAINT SUPPLIES,8000,general
+Buildings & Grounds,City Buildings,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,2000,general
+Buildings & Grounds,City Buildings,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,8000,general
+Buildings & Grounds,City Buildings,Utilities,Utilities,UTILITIES,112800,general
+Buildings & Grounds,City Buildings,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,805,general
+Buildings & Grounds,City Buildings,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,20280,general
+Buildings & Grounds,City Buildings,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,26195,general
+Buildings & Grounds,City Buildings,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,1355,general
+Police,Police Department,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,7000,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,500,general
+Police,Police Department,Utilities,Utilities,UTILITIES,3300,general
+Fire/EMS,Fire Department,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,19550,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,4000,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,1500,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,4000,general
+Fire/EMS,Fire Department,Utilities,Utilities,UTILITIES,30350,general
+Fire/EMS,Fire Department,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,19500,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,2500,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,1000,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,4000,general
+Fire/EMS,Fire Department,Utilities,Utilities,UTILITIES,38740,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,SALARIES & WAGES-PD FACILITY,47385,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,OVERTIME,3418,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,FICA,3886,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,WRS,3683,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,HEALTH INS,27854,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,LIFE INS,73,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,DISABILITY INS,294,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,DENTAL INS,1497,general
+Police,Police Department,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,39200,general
+Police,Police Department,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,750,general
+Police,Police Department,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,400,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,2500,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,2000,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,8000,general
+Police,Police Department,Utilities,Utilities,UTILITIES,108350,general
+Police,Police Department,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,23495,general
+General Government,Interdepartmental,Salary & Benefits,Salary & Benefits,FICA,12240,general
+General Government,Interdepartmental,Salary & Benefits,Salary & Benefits,EMPLOYEE RETIREMENT RESERVE,160000,general
+General Government,Interdepartmental,General Office,General Office,OFFICE SUPPLIES - INTERDEPT,6000,general
+General Government,Interdepartmental,General Office,General Office,SPECIAL ASSESSMENTS-CITY,40,general
+General Government,Interdepartmental,Contingency,Other Expenses,CONTINGENCY - UNDESIGNATED,89500,general
+General Government,Interdepartmental,Contingency,Other Expenses,CONTINGENCY - DESIGNATED,15000,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - POLICE,6167536,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,OVERTIME,481618,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,10122,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,FTO DIFFERENTIAL,2000,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,FICA,516361,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,WRS,920420,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,LONGEVITY,12015,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,HEALTH INS,1379200,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,LIFE INS,8793,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,DISABILITY INS,25360,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,DENTAL INS,75067,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,TAXABLE CLOTH ALLOW/STIPEND,40500,general
+Police,Police Department,Salary & Benefits,Salary & Benefits,HOLIDAY PREMIUM,36031,general
+Police,Police Department,Software and Contracted Services,Software and Contracted Services,PROFESSIONAL SERVICES,45120,general
+Police,Police Department,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,4300,general
+Police,Police Department,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",32705,general
+Police,Police Department,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL/CROSS GUARDS,5500,general
+Police,Police Department,General Office,General Office,OFFICE SUPPLIES & POSTAGE,13000,general
+Police,Police Department,General Office,General Office,"PUBLICATIONS, DUES",3200,general
+Police,Police Department,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,900,general
+Police,Police Department,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",PROTECTIVE GEAR,36600,general
+Police,Police Department,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,58500,general
+Police,Police Department,"Training, Travel, Tuition","Training, Travel, Tuition",TUITION REIMBURSEMENT,3845,general
+Police,Police Department,"Training, Travel, Tuition","Training, Travel, Tuition",YMCA MEMBERSHIP,7200,general
+Police,Police Department,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",66000,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,28750,general
+Police,Police Department,General Office,General Office,PUBLIC INFORMATION & EDUCATION,12500,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,1000,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,13500,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",INVESTIGATIVE SUPPLIES,21200,general
+Police,Police Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",K-9 UNIT,1800,general
+Police,Police Department,Equipment Replacement Reserve,Other Expenses,EQUIPMENT REPLACEMENT RESERVE,32536,general
+Police,Police Department,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,133000,general
+Police,Police Department,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,458230,general
+Police,Police Department,MPSIS,Police/Fire Systems,MPSIS ALLOCATION,187982,general
+Police,Police Department,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,236592,general
+Police,Police Department,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,56240,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - FIRE,1919175,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,OVERTIME,240799,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,OVERTIME POX,130620,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,23400,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,FICA,218811,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,WRS,388098,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,LONGEVITY,1350,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,POC SERVICES,509690,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,HEALTH INS,479692,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,LIFE INS,5332,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,DISABILITY INS,8864,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,DENTAL INS,24076,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,TAXABLE CLOTHING ALLOWANCE,8500,general
+Fire/EMS,Fire Department,Salary & Benefits,Salary & Benefits,HOLIDAY PREMIUM,26747,general
+Fire/EMS,Fire Department,Software and Contracted Services,Software and Contracted Services,PROFESSIONAL SERVICES,530,general
+Fire/EMS,Fire Department,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,13500,general
+Fire/EMS,Fire Department,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",21400,general
+Fire/EMS,Fire Department,Software and Contracted Services,Software and Contracted Services,PUBLIC NOTICES/ADS,530,general
+Fire/EMS,Fire Department,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,8755,general
+Fire/EMS,Fire Department,General Office,General Office,OFFICE SUPPLIES & POSTAGE,3185,general
+Fire/EMS,Fire Department,General Office,General Office,"PUBLICATIONS, DUES",5800,general
+Fire/EMS,Fire Department,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS,12995,general
+Fire/EMS,Fire Department,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",PROTECTIVE GEAR,68540,general
+Fire/EMS,Fire Department,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,26830,general
+Fire/EMS,Fire Department,"Training, Travel, Tuition","Training, Travel, Tuition",TUITION REIMBURSEMENT,18000,general
+Fire/EMS,Fire Department,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",85000,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,10610,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",MEDICAL/EMS SUPPLIES,10815,general
+Fire/EMS,Fire Department,General Office,General Office,PUBLIC INFORMATION & EDUCATION,5305,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,3275,general
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,25000,general
+Fire/EMS,Fire Department,General Office,General Office,COMMUNICATIONS EXPENSE,12200,general
+Fire/EMS,Fire Department,Utilities,Utilities,UTILITIES,5200,general
+Fire/EMS,Fire Department,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,41200,general
+Fire/EMS,Fire Department,General Office,General Office,LEASE/RENTAL COSTS,9550,general
+Fire/EMS,Fire Department,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,250740,general
+Fire/EMS,Fire Department,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,176046,general
+Fire/EMS,Fire Department,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,22670,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - BLDG INSP,291886,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,OVERTIME,3749,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,31836,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,FICA,25189,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,WRS,21564,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,LONGEVITY,1800,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,HEALTH INS,69886,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,LIFE INS,1331,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,DISABILITY INS,1300,general
+Buildings & Grounds,Building Inspection,Salary & Benefits,Salary & Benefits,DENTAL INS,3671,general
+Buildings & Grounds,Building Inspection,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",440,general
+Buildings & Grounds,Building Inspection,General Office,General Office,OFFICE SUPPLIES & POSTAGE,900,general
+Buildings & Grounds,Building Inspection,General Office,General Office,"PUBLICATIONS, DUES",2000,general
+Buildings & Grounds,Building Inspection,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,2000,general
+Buildings & Grounds,Building Inspection,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,10000,general
+Buildings & Grounds,Building Inspection,Vehicle Expense,"Vehicle Expense, Gas, Fuel",VEHICLE EXPENSE,3000,general
+Buildings & Grounds,Building Inspection,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,5000,general
+Buildings & Grounds,Building Inspection,General Office,General Office,PUBLIC INFORMATION & EDUCATION,200,general
+Buildings & Grounds,Building Inspection,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,400,general
+Buildings & Grounds,Building Inspection,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,2000,general
+Buildings & Grounds,Building Inspection,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,65040,general
+Buildings & Grounds,Building Inspection,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,12760,general
+Buildings & Grounds,Building Inspection,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,2305,general
+Fire/EMS,Other Public Safety,Salary & Benefits,Salary & Benefits,PER DIEMS - POLICE & FIRE COMM,1500,general
+Fire/EMS,Other Public Safety,EMS,EMS,WEIGHTS & MEASURES,6000,general
+Fire/EMS,Other Public Safety,DaneCom System,Police/Fire Systems,DANE COM/ANALOG TACTICAL,146500,general
+Fire/EMS,Other Public Safety,EMS,EMS,FITCHRONA EMS CONTRIBUTION,1525670,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - PUBLIC WKS,1117490,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,OVERTIME,63104,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,13734,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,FICA,92947,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,WRS,87009,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,LONGEVITY,3839,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,PER DIEMS - BD OF PUBLIC WKS,3050,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,HEALTH INS,250038,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,LIFE INS,3107,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,DISABILITY INS,5325,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,DENTAL INS,13566,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,PW Holiday Premium,5955,general
+Public Works,Public Works,Salary & Benefits,Salary & Benefits,PW ON CALL PAY,10875,general
+Public Works,Public Works,Software and Contracted Services,Software and Contracted Services,PROFESSIONAL SERVICES,8000,general
+Public Works,Public Works,Street Light/Traffic Signal Service,Street Light/Traffic Signal Service,STREET LIGHT SERVICE - MG&E,260000,general
+Public Works,Public Works,Street Light/Traffic Signal Service,Street Light/Traffic Signal Service,STREET LIGHT MAINTENANCE,30000,general
+Public Works,Public Works,Street Light/Traffic Signal Service,Street Light/Traffic Signal Service,TRAFFIC SIGNAL MAINTENANCE,33500,general
+Public Works,Public Works,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",32350,general
+Public Works,Public Works,Software and Contracted Services,Software and Contracted Services,PUBLIC NOTICES/ADS,1100,general
+Public Works,Public Works,General Office,General Office,OFFICE SUPPLIES & POSTAGE,2100,general
+Public Works,Public Works,General Office,General Office,"PUBLICATIONS, DUES",11000,general
+Public Works,Public Works,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,19570,general
+Public Works,Public Works,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,17710,general
+Public Works,Public Works,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,500,general
+Public Works,Public Works,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",54500,general
+Public Works,Public Works,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,1000,general
+Public Works,Public Works,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,42200,general
+Public Works,Public Works,General Office,General Office,COMMUNICATIONS EXPENSE,1500,general
+Public Works,Public Works,Utilities,Utilities,UTILITIES,250,general
+Public Works,Public Works,Road/Path Maintenance (incl. Debt Payments),Road/Path Maintenance,ROADWAY SUPPLIES,179425,general
+Public Works,Public Works,Street Light/Traffic Signal Service,Street Light/Traffic Signal Service,POLES & LIGHTS REPLACE STOCK,22500,general
+Public Works,Public Works,Road/Path Maintenance (incl. Debt Payments),Road/Path Maintenance,ROAD MAINTENANCE,416000,general
+Public Works,Public Works,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,71300,general
+Public Works,Public Works,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,167595,general
+Public Works,Public Works,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,92092,general
+Public Works,Public Works,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,8190,general
+Community,HNI,Salary & Benefits,Salary & Benefits,SALARIES & WAGES-HNI,89399,general
+Community,HNI,Salary & Benefits,Salary & Benefits,FICA,6839,general
+Community,HNI,Salary & Benefits,Salary & Benefits,WRS,6481,general
+Community,HNI,Salary & Benefits,Salary & Benefits,PER DIEMS - COMMISSIONS & BDS,1600,general
+Community,HNI,Salary & Benefits,Salary & Benefits,LIFE INS,54,general
+Community,HNI,Salary & Benefits,Salary & Benefits,DISABILITY INS,400,general
+Community,HNI,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",400,general
+Community,HNI,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,1600,general
+Community,HNI,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,290,general
+Community,HNI,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPP,1600,general
+Community,HNI,General Office,General Office,PUBLIC INFORMATION & EDUCATION,300,general
+Community,HNI,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,7225,general
+Community,HNI,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,1835,general
+Community,HNI,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,540,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - SENIOR CTR,609134,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,18670,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,FICA,48378,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,WRS,44495,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,LONGEVITY,4590,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,PER DIEMS - COMM ON AGING,900,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,HEALTH INS,150613,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,LIFE INS,2171,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,DISABILITY INS,2703,general
+Community,Senior Center,Salary & Benefits,Salary & Benefits,DENTAL INS,8025,general
+Community,Senior Center,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,1000,general
+Community,Senior Center,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",1035,general
+Community,Senior Center,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL,13940,general
+Community,Senior Center,General Office,General Office,OFFICE SUPPLIES & POSTAGE,1650,general
+Community,Senior Center,General Office,General Office,"PUBLICATIONS, DUES",475,general
+Community,Senior Center,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,2600,general
+Community,Senior Center,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,350,general
+Community,Senior Center,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",500,general
+Community,Senior Center,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,600,general
+Community,Senior Center,General Office,General Office,PUBLIC INFORMATION & EDUCATION,1000,general
+Community,Senior Center,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,2250,general
+Community,Senior Center,Program Expenses,Program Expenses,NUTRITION PROGRAM,3500,general
+Community,Senior Center,Program Expenses,Program Expenses,SENIOR PROGRAMS EXPENSE,2500,general
+Community,Senior Center,Program Expenses,Program Expenses,VOLUNTEER PROGRAM EXP,2500,general
+Community,Senior Center,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,400,general
+Community,Senior Center,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,50085,general
+Community,Senior Center,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,19405,general
+Community,Senior Center,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,4935,general
+Community,Community Center,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,22623,general
+Community,Community Center,Salary & Benefits,Salary & Benefits,FICA,1731,general
+Community,Community Center,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,19200,general
+Community,Community Center,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,500,general
+Community,Community Center,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,10000,general
+Community,Community Center,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,2000,general
+Community,Community Center,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,7000,general
+Community,Community Center,Utilities,Utilities,UTILITIES & PAY TELEPHONE,39900,general
+Community,Community Center,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,5845,general
+Community,Neighborhood Hub,Salary & Benefits,Salary & Benefits,SALARIES & WAGES,28179,general
+Community,Neighborhood Hub,Salary & Benefits,Salary & Benefits,FICA,2156,general
+Community,Neighborhood Hub,Salary & Benefits,Salary & Benefits,WRS,2043,general
+Community,Neighborhood Hub,Salary & Benefits,Salary & Benefits,LIFE INS,41,general
+Community,Neighborhood Hub,Salary & Benefits,Salary & Benefits,DISABILITY INS,175,general
+Community,Neighborhood Hub,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,11500,general
+Community,Neighborhood Hub,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,400,general
+Community,Neighborhood Hub,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,5000,general
+Community,Neighborhood Hub,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,1500,general
+Community,Neighborhood Hub,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,4000,general
+Community,Neighborhood Hub,Utilities,Utilities,UTILITIES & PAY TELEPHONE,25550,general
+Community,Neighborhood Hub,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,4705,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - PARKS DEPT,542147,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,OVERTIME,21984,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,LTE/SEASONAL WAGES,62964,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,FICA,49467,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,WRS,41813,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,LONGEVITY,2458,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,PER DIEMS - PARKS COMMISSION,2220,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,HEALTH INS,153120,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,LIFE INS,1653,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,DISABILITY INS,2592,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,DENTAL INS,8316,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,Parks Holiday Premium,6193,general
+Parks & Recreation,Parks Department,Salary & Benefits,Salary & Benefits,PARKS ON CALL PAY,10875,general
+Parks & Recreation,Parks Department,Software and Contracted Services,Software and Contracted Services,PUBLIC NOTICES/ADS,750,general
+Parks & Recreation,Parks Department,Golf Course Maintenance,Golf Course Maintenance,GOLF COURSE MAINTENANCE,57000,general
+Parks & Recreation,Parks Department,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL,124500,general
+Parks & Recreation,Parks Department,General Office,General Office,OFFICE SUPPLIES & POSTAGE,550,general
+Parks & Recreation,Parks Department,General Office,General Office,"PUBLICATIONS, DUES",1050,general
+Parks & Recreation,Parks Department,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,6975,general
+Parks & Recreation,Parks Department,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,8865,general
+Parks & Recreation,Parks Department,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",5250,general
+Parks & Recreation,Parks Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,18300,general
+Parks & Recreation,Parks Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,46425,general
+Parks & Recreation,Parks Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,11050,general
+Parks & Recreation,Parks Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BUILDING REPAIRS & MAINTENANCE,22800,general
+Parks & Recreation,Parks Department,Utilities,Utilities,UTIL (SHELTERS) & TELEPHONE,73860,general
+Parks & Recreation,Parks Department,Equipment Replacement Reserve,Other Expenses,EQUIPMENT REPLACEMENT RESERVE,5365,general
+Parks & Recreation,Parks Department,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,34000,general
+Parks & Recreation,Parks Department,General Office,General Office,LEASE/RENTAL COSTS,2500,general
+Parks & Recreation,Parks Department,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,59400,general
+Parks & Recreation,Parks Department,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,39065,general
+Parks & Recreation,Parks Department,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,4800,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - RECREATION,158952,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,OVERTIME,2597,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,67128,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,FICA,17556,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,WRS,11771,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,LONGEVITY,810,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,HEALTH INS,39196,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,LIFE INS,308,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,DISABILITY INS,772,general
+Parks & Recreation,Recreation & Leisure,Salary & Benefits,Salary & Benefits,DENTAL INS,2039,general
+Parks & Recreation,Recreation & Leisure,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",7000,general
+Parks & Recreation,Recreation & Leisure,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,70000,general
+Parks & Recreation,Recreation & Leisure,General Office,General Office,OFFICE SUPPLIES & POSTAGE,350,general
+Parks & Recreation,Recreation & Leisure,General Office,General Office,"PUBLICATIONS, DUES",800,general
+Parks & Recreation,Recreation & Leisure,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,1400,general
+Parks & Recreation,Recreation & Leisure,Vehicle Expense,"Vehicle Expense, Gas, Fuel",VEHICLE OPERATING EXPENSE,500,general
+Parks & Recreation,Recreation & Leisure,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,4000,general
+Parks & Recreation,Recreation & Leisure,General Office,General Office,PUBLIC INFORMATION & EDUCATION,5700,general
+Parks & Recreation,Recreation & Leisure,Program Expenses,Program Expenses,RECREATION PROGRAMS EXPENSE,26000,general
+Parks & Recreation,Recreation & Leisure,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,350,general
+Parks & Recreation,Recreation & Leisure,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,21700,general
+Parks & Recreation,Recreation & Leisure,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,8985,general
+Parks & Recreation,Recreation & Leisure,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,2770,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - COMMUNIC,284650,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,9347,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,FICA,22556,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,WRS,20699,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,LONGEVITY,720,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,HEALTH INS,67050,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,LIFE INS,782,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,DISABILITY INS,1200,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,DENTAL INS,3535,general
+General Government,FACTv,Salary & Benefits,Salary & Benefits,COMM HOLIDAY PREMIUM,128,general
+General Government,FACTv,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT - BY OTHERS,3000,general
+General Government,FACTv,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",14330,general
+General Government,FACTv,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,1000,general
+General Government,FACTv,General Office,General Office,OFFICE SUPPLIES & POSTAGE,500,general
+General Government,FACTv,General Office,General Office,"PUBLICATIONS, DUES",1345,general
+General Government,FACTv,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,3500,general
+General Government,FACTv,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,115,general
+General Government,FACTv,Vehicle Expense,"Vehicle Expense, Gas, Fuel",VEHICLE EXPENSE,2500,general
+General Government,FACTv,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,9740,general
+General Government,FACTv,General Office,General Office,PUBLIC INFORMATION & EDUCATION,1000,general
+General Government,FACTv,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIRS & MAINT SUPPLIES,3000,general
+General Government,FACTv,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,875,general
+General Government,FACTv,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,34205,general
+General Government,FACTv,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,11085,general
+General Government,FACTv,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,2710,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - PLANNING,325426,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,OVERTIME,7482,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,7704,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,FICA,26057,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,WRS,24136,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,PER DIEMS - COMMISSIONS & BDS,4090,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,HEALTH INS,67050,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,LIFE INS,794,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,DISABILITY INS,1142,general
+Planning,Zoning & Planning,Salary & Benefits,Salary & Benefits,DENTAL INS,3535,general
+Planning,Zoning & Planning,Software and Contracted Services,Software and Contracted Services,PROFESSIONAL SERVICES,5000,general
+Planning,Zoning & Planning,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",300,general
+Planning,Zoning & Planning,Software and Contracted Services,Software and Contracted Services,PUBLIC NOTICES/ADS,7000,general
+Planning,Zoning & Planning,General Office,General Office,OFFICE SUPPLIES & POSTAGE,1600,general
+Planning,Zoning & Planning,General Office,General Office,"PUBLICATIONS, DUES",3600,general
+Planning,Zoning & Planning,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,8400,general
+Planning,Zoning & Planning,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,700,general
+Planning,Zoning & Planning,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,500,general
+Planning,Zoning & Planning,General Office,General Office,PUBLIC INFORMATION & EDUCATION,1000,general
+Planning,Zoning & Planning,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,36950,general
+Planning,Zoning & Planning,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,4950,general
+Planning,Zoning & Planning,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,2170,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - EDC,355192,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,FICA,27395,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,WRS,25963,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,LONGEVITY,2700,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,PER DIEMS - ECON DEV COMM,1080,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,HEALTH INS,67050,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,LIFE INS,1953,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,DISABILITY INS,1200,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,DENTAL INS,3535,general
+Planning,Economic Development,Salary & Benefits,Salary & Benefits,EDC Holiday Premium,214,general
+Planning,Economic Development,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",1440,general
+Planning,Economic Development,General Office,General Office,OFFICE SUPPLIES & POSTAGE,1675,general
+Planning,Economic Development,General Office,General Office,"PUBLICATIONS, DUES",2285,general
+Planning,Economic Development,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,3435,general
+Planning,Economic Development,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,870,general
+Planning,Economic Development,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,1250,general
+Planning,Economic Development,General Office,General Office,COMMUNICATIONS EXPENSE,410,general
+Planning,Economic Development,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,26125,general
+Planning,Economic Development,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,10650,general
+Planning,Economic Development,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,1625,general
+Library,Library,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - LIBRARY SVC,1283727,library
+Library,Library,Salary & Benefits,Salary & Benefits,OVERTIME,1339,library
+Library,Library,Salary & Benefits,Salary & Benefits,PT/LTE/SEASONAL WAGES,84317,library
+Library,Library,Salary & Benefits,Salary & Benefits,FICA,104968,library
+Library,Library,Salary & Benefits,Salary & Benefits,WRS,72476,library
+Library,Library,Salary & Benefits,Salary & Benefits,LIBRARY - LONGEVITY,2745,library
+Library,Library,Salary & Benefits,Salary & Benefits,PER DIEMS - LIBRARY BOARD,500,library
+Library,Library,Salary & Benefits,Salary & Benefits,HEALTH INS,223835,library
+Library,Library,Salary & Benefits,Salary & Benefits,LIFE INS,2436,library
+Library,Library,Salary & Benefits,Salary & Benefits,DISABILITY INS,4951,library
+Library,Library,Salary & Benefits,Salary & Benefits,DENTAL INS,10942,library
+Library,Library,Software and Contracted Services,Software and Contracted Services,REPAIRS & MAINT BY OTHERS,10000,library
+Library,Library,Software and Contracted Services,Software and Contracted Services,"SOFTWARE, SUBSCRIPTIONS, MAINT",4675,library
+Library,Library,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL SERVICES,126940,library
+Library,Library,Software and Contracted Services,Software and Contracted Services,CONTRCT SVC- PERFRMR & PRSNTRS,3000,library
+Library,Library,General Office,General Office,OFFICE SUPPLIES & POSTAGE,525,library
+Library,Library,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,4000,library
+Library,Library,"Training, Travel, Tuition","Training, Travel, Tuition",VEHICLE USE REIMBURSEMENT,205,library
+Library,Library,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",1000,library
+Library,Library,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,22000,library
+Library,Library,General Office,General Office,PUBLIC INFORMATION & EDUCATION,1000,library
+Library,Library,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINTENANCE SUPPLIES,2000,library
+Library,Library,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT OPERATING EXPENSE,31650,library
+Library,Library,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",BLDG CUSTODIAL SUPPLIES,4000,library
+Library,Library,Utilities,Utilities,UTILITIES & TELEPHONE,94000,library
+Library,Library,Program Expenses,Program Expenses,LIBRARY COLLECTION,190000,library
+Library,Library,Election Costs,Election Costs,OTHER OPERATING EXP,500,library
+Library,Library,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,300,library
+Library,Library,General Office,General Office,LEASE/RENTAL COSTS,14100,library
+Library,Library,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,103940,library
+Library,Library,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,39985,library
+Library,Library,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,19855,library
+Transit,Transit,Metro Transit Services,Metro Transit Services,METRO TRANSIT SERVICES,2610000,transit
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,SALARIES & WAGES - FORESTRY,228578,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,OVERTIME,4526,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,LTE/SEASONAL WAGES,7985,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,FICA,18464,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,WRS,16920,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,LONGEVITY,271,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,PER DIEMS - TREE ADVISORY COMM,1200,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,HEALTH INS,74189,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,LIFE INS,752,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,DISABILITY INS,1096,forestry
+Parks & Recreation,Forestry,Salary & Benefits,Salary & Benefits,DENTAL INS,4016,forestry
+Parks & Recreation,Forestry,Software and Contracted Services,Software and Contracted Services,PUBLIC NOTICES/ADS,500,forestry
+Parks & Recreation,Forestry,Software and Contracted Services,Software and Contracted Services,OTHER CONTRACTUAL,60230,forestry
+Parks & Recreation,Forestry,General Office,General Office,OFFICE SUPPLIES & POSTAGE,200,forestry
+Parks & Recreation,Forestry,General Office,General Office,"PUBLICATIONS, DUES",1185,forestry
+Parks & Recreation,Forestry,Uniforms & Protective Gear,"Equipment: Materials, Supplies, Replacement Funds",UNIFORMS & PROTECTIVE GEAR,3825,forestry
+Parks & Recreation,Forestry,"Training, Travel, Tuition","Training, Travel, Tuition",TRAINING & TRAVEL,3650,forestry
+Parks & Recreation,Forestry,Vehicle Expense,"Vehicle Expense, Gas, Fuel","VEHICLE EXPENSE (G&O, REPAIRS)",2250,forestry
+Parks & Recreation,Forestry,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",OPERATING MATERIALS & SUPPLIES,4700,forestry
+Parks & Recreation,Forestry,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",REPAIR & MAINT SUPPLIES,1000,forestry
+Parks & Recreation,Forestry,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",EQUIPMENT EXPENSE,7650,forestry
+Parks & Recreation,Forestry,Gasoline and Fuel,"Vehicle Expense, Gas, Fuel",GASOLINE/DIESEL FUEL,500,forestry
+Parks & Recreation,Forestry,IT Expenses,IT Expenses,IT OPERATING ISF ALLOCATION,15850,forestry
+Parks & Recreation,Forestry,Insurance Expenses,Insurance Expenses,INSURANCE ISF ALLOCATION,8170,forestry
+Parks & Recreation,Forestry,IT Expenses,IT Expenses,IT CAPITAL ISF ALLOCATION,1085,forestry
+Parks & Recreation,Forestry,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",PARKS EQUIPMENT REPLACEMENT,3644,forestry
+Parks & Recreation,Forestry,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",FORESTRY EQUIPMENT,32502,forestry
+Parks & Recreation,Forestry,Software and Contracted Services,Software and Contracted Services,TRX TO WATER FUND,20740,forestry
+Buildings & Grounds,City Buildings,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",LEVY-VIDEO SECURITY SYSTEM,12500,capital
+General Government,Admin,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-GENERAL FLEET VEHICLES,2100,capital
+General Government,Assessing,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-ASSESSING FLEET VEHICLES,2100,capital
+Buildings & Grounds,City Buildings,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-B&G FLEET,4400,capital
+General Government,FACTv,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-FACTv FLEET VEHICLES,2000,capital
+General Government,FACTv,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",LEVY-VIDEO SWITCHERS,5950,capital
+General Government,FACTv,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",LEVY-CITY-WIDE AV EQUIP,21960,capital
+General Government,Interdepartmental,General Office,General Office,LEVY-GPS SYSTEM,2400,capital
+Police,Police Department,Building Expenses,Building Expenses,LEVY-POLICE EVIDENCE FACILITY,5667,capital
+Police,Police Department,Building Expenses,Building Expenses,LEVY-POLICE FACILITY,150000,capital
+Police,Police Department,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-RTIC,228624,capital
+Police,Police Department,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-PD EQUIPMENT,16436,capital
+Police,Police Department,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-PD FLEET VEHICLES,324369,capital
+Fire/EMS,Fire Department,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-FIRE WATER TENDERS,40000,capital
+Fire/EMS,Fire Department,Building Expenses,Building Expenses,LEVY-FIRE STATION 3 BLDG SYS,16750,capital
+Fire/EMS,Fire Department,Building Expenses,Building Expenses,LEVY-FIRE STATION 2 BLDG SYS,16751,capital
+Fire/EMS,Fire Department,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",LEVY-SCBA,8750,capital
+Fire/EMS,Fire Department,Building Expenses,Building Expenses,LEVY-FIRE HEADQUARTERS,7335,capital
+Fire/EMS,Fire Department,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-FD FLEET VEHICLES,47500,capital
+Fire/EMS,Other Public Safety,EMS,EMS,LEVY-EMS FLEET REPLACEMENT,158059,capital
+Buildings & Grounds,Building Inspection,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-BLDG INSPECT VEH,5099,capital
+Fire/EMS,Fire Department,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-FRATS,15000,capital
+Public Works,Public Works,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-HIGHWAY EQUIPMENT,260032,capital
+Public Works,Public Works,Road/Path Maintenance (incl. Debt Payments),Road/Path Maintenance,LEVY-STREET RESURFACE PRGM,229646,capital
+Public Works,Public Works,Road/Path Maintenance (incl. Debt Payments),Road/Path Maintenance,LEVY-SIDEWALK & PATH IMPROV,35777,capital
+Public Works,Public Works,Road/Path Maintenance (incl. Debt Payments),Road/Path Maintenance,LEVY-MAINTENANCE OF ARTERIALS,75092,capital
+Library,Library,Building Expenses,Building Expenses,LEVY-LIBRARY BUILDING SYS REPL,6799,capital
+Parks & Recreation,Recreation & Leisure,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-REC EQUIPMENT,6350,capital
+Parks & Recreation,Parks Department,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-PARKS EQUIPMENT,159884,capital
+Parks & Recreation,Parks Department,Road/Path Maintenance,Road/Path Maintenance,LEVY-PATH RESURFACE & IMPR,47703,capital
+Parks & Recreation,Parks Department,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-PARK SYSTEM IMPROVEMENTS,69613,capital
+Parks & Recreation,Parks Department,Road/Path Maintenance,Road/Path Maintenance,LEVY-PARKING LOT RESURFACING,80618,capital
+Parks & Recreation,Parks Department,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-EXISTING LARGE PARK SHELT,54590,capital
+Parks & Recreation,Parks Department,Equipment Replacement Funds,"Equipment: Materials, Supplies, Replacement Funds",LEVY-NEIGHBORHOOD HUB,23334,capital
+Buildings & Grounds,City Buildings,Building Expenses,Building Expenses,LEVY-CITY CAMPUS BLDG SYSTEMS,58716,capital
+Buildings & Grounds,City Buildings,Building Expenses,Building Expenses,LEVY-MAINT FAC BLDG SYS REPLAC,9250,capital
+Community,Senior Center,Vehicle Expense,"Vehicle Expense, Gas, Fuel",LEVY-SENIOR CENTER FLEET VEH,2400,capital
+Community,Senior Center,Equipment Materials & Supplies,"Equipment: Materials, Supplies, Replacement Funds",LEVY-SR/CC SEATING AND TABLES,6799,capital
+Buildings & Grounds,City Buildings,Debt Payments,Debt Payments,City Buildings,101198.58,debt
+Fire/EMS,Fire Department,"Debt Payments (Stations, Engines, Equipment)",Debt Payments,"Fire Stations, Engines & Equipment",798002.27,debt
+Fire/EMS,Other Public Safety,Debt Payments (EMS Fleet),Debt Payments,EMS Fleet,7972.54,debt
+Library,Library,Debt Payments,Debt Payments,Library,555000.00,debt
+Parks & Recreation,Parks Department,Debt Payments,Debt Payments,Parks,80437.50,debt
+Police,Police Department,Debt Payments (Police Facility),Debt Payments,Police Facility,1739023.85,debt
+Public Works,Public Works,"Debt Payments (Buildings, Equipment)",Debt Payments,Public Works Buildings & Equipment,63508.89,debt
+Public Works,Public Works,Debt Payments (Major Road Reconstruction),Debt Payments,Major Road Reconstruction,884773.33,debt
+Public Works,Public Works,Road/Path Maintenance (incl. Debt Payments),Debt Payments,Road/Path Maintenance,300083.04,debt
